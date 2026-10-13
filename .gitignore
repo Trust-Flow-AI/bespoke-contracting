@@ -1,0 +1,34 @@
+# tfs: src=templates/_shared/gitignore.tpl v=1 sha=c6d840008661
+# secrets & env — never committed (workspace law: private repo ≠ confidential repo)
+.env
+.env.*
+!.env.example
+*.local
+secrets*
+*.pem
+*.key
+
+# junk
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# data dumps & binaries stay out of git (platform storage or re-derive instead)
+*.zip
+*.pdf
+*.mp4
+*.mov
+
+# tabular exports — PII/cost exposure vector
+*.xlsx
+*.csv
+
+# client-private / David-only material (vault convention; harmless elsewhere)
+99-internal-private/
+
+# local session artifacts — per-user Claude Code overrides stay out of git
+.claude/*.lock
+.claude/settings.local.json
+.claude/worktrees/

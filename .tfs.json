@@ -1,0 +1,114 @@
+{
+  "tfsVersion": 1,
+  "name": "bespoke-contracting",
+  "type": "client-vault",
+  "owner": "Trust-Flow-AI",
+  "repoSlug": "Trust-Flow-AI/bespoke-contracting",
+  "date": "2026-10-13",
+  "tfsSha": "a4974f1",
+  "vars": {
+    "PURPOSE": "Client vault for TrustFlow's engagement with Bespoke Contracting LLC (Tyler Coffey, Kansas City deck and outdoor-living builder): the simple brochure website build, the platform decision, every client touch, and the content kit; build code gets its own repo if the site is coded.",
+    "PROJECT_NAME": "bespoke-contracting",
+    "TYPE": "client-vault",
+    "OWNER": "Trust-Flow-AI",
+    "REPO_SLUG": "Trust-Flow-AI/bespoke-contracting",
+    "DATE": "2026-10-13",
+    "TFS_SHA": "a4974f1",
+    "TRACKER_FILES": "`PROJECT.md` (status hub, rewritten at every close-out)"
+  },
+  "files": {
+    ".claude/commands/capture.md": {
+      "src": "universal/commands/capture.md",
+      "v": 2,
+      "sha": "b09025a4b9da"
+    },
+    ".claude/commands/eod.md": {
+      "src": "universal/commands/eod.md",
+      "v": 2,
+      "sha": "3ba07fe79200"
+    },
+    ".claude/commands/integrity.md": {
+      "src": "universal/commands/integrity.md",
+      "v": 3,
+      "sha": "b8f6ea46b0d5"
+    },
+    ".claude/commands/smoke.md": {
+      "src": "universal/commands/smoke.md",
+      "v": 2,
+      "sha": "973e5e7e360c"
+    },
+    ".claude/commands/sync-template.md": {
+      "src": "universal/commands/sync-template.md",
+      "v": 1,
+      "sha": "227bffb332fe"
+    },
+    ".claude/skills/worktree-mechanics/SKILL.md": {
+      "src": "universal/skills/worktree-mechanics/SKILL.md",
+      "v": 1,
+      "sha": "44e54a8dff23"
+    },
+    ".gitignore": {
+      "src": "templates/_shared/gitignore.tpl",
+      "v": 1,
+      "sha": "c6d840008661"
+    },
+    ".gitattributes": {
+      "src": "templates/_shared/gitattributes.tpl",
+      "v": 1,
+      "sha": "10454c5dcfe9"
+    },
+    "README.md": {
+      "src": "templates/_shared/README.md.tpl",
+      "v": 2,
+      "sha": "420fc31f4ba9"
+    },
+    "docs/decisions.md": {
+      "src": "templates/_shared/decisions.md.tpl",
+      "v": 2,
+      "sha": "e270868e8a83"
+    },
+    ".claude/settings.json": {
+      "src": "templates/client-vault/settings.json.tpl",
+      "v": 1,
+      "sha": "62a4ed3d0d6f"
+    },
+    "PROJECT.md": {
+      "src": "templates/client-vault/PROJECT.md.tpl",
+      "v": 2,
+      "sha": "46881c200ca1"
+    },
+    ".claude/commands/brief.md": {
+      "src": "templates/client-vault/commands/brief.md",
+      "v": 1,
+      "sha": "4536a50c2659"
+    },
+    ".claude/commands/file.md": {
+      "src": "templates/client-vault/commands/file.md",
+      "v": 1,
+      "sha": "20883bf27e1e"
+    },
+    ".claude/commands/gate.md": {
+      "src": "templates/client-vault/commands/gate.md",
+      "v": 1,
+      "sha": "a2996603ccd9"
+    },
+    ".claude/commands/lint.md": {
+      "src": "templates/client-vault/commands/lint.md",
+      "v": 1,
+      "sha": "11af777512ee"
+    },
+    "CLAUDE.md#doctrine": {
+      "src": "doctrine/universal.md",
+      "v": 1,
+      "sha": "d9abf8ce18f8"
+    },
+    "CLAUDE.md#type": {
+      "src": "templates/client-vault/claude-section.md",
+      "v": 2,
+      "sha": "b4df65ace73c"
+    }
+  },
+  "steps": {
+    "written": "2026-10-13T21:49:48.985Z"
+  }
+}

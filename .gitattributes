@@ -1,0 +1,4 @@
+# tfs: src=templates/_shared/gitattributes.tpl v=1 sha=10454c5dcfe9
+* text=auto eol=lf
+docs/decisions.md merge=union
+TASKS.md merge=union
