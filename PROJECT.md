@@ -7,19 +7,21 @@
 
 ---
 
-## Status — updated 2026-10-13 (end of day)
+## Status — updated 2026-10-14 (midday)
 
-Opened at the 2026-10-08 meeting. Tyler answered all 12 pre-build questions, sent 6 testimonials, project notes and the photo zip on 2026-10-13 (digest: `03-discovery/2026-10-13-tyler-intake-answers.md`). On 2026-10-12 he asked what platform the site runs on and what it costs. David ruled the shape of the job on 2026-10-13 (D-003: product pilot, free to Tyler, Tyler self-edits and hands off, no tail). The platform options were fact-checked against official pages the same day (`04-technical/cms-research-2026-10-13.md`): Squarespace Core is the recommendation (D-001, still PROPOSED); Astro + Sanity is the runner-up if David wants the coded path. On 2026-10-14 David ruled "b" (site #5 must be mostly Claude-built), which takes Squarespace off the table as the product (D-004); **Webflow in Tyler's own workspace, Premium plan, is now the proposal and waits on David's yes.** The Squarespace reply draft in Gmail (`r-5587051635404152048`) is stale; the Webflow version is written at `01-client/drafts/2026-10-14-tyler-platform-reply-webflow.md` and becomes the Gmail draft on his yes. Next milestone: ruling made and reply sent, target 2026-10-14.
+Opened at the 2026-10-08 meeting. Tyler answered all 12 pre-build questions, sent 6 testimonials, project notes and the photo zip on 2026-10-13 (digest: `03-discovery/2026-10-13-tyler-intake-answers.md`). On 2026-10-12 he asked what platform the site runs on and what it costs. David ruled the shape (D-003, 2026-10-13: product pilot, free to Tyler, self-edit and hand-off, no tail), then "b" (D-004, 2026-10-14: site #5 must be mostly Claude-built), then **Webflow in Tyler's own workspace on the Premium plan (D-004 update, 2026-10-14)**. Facts behind it: `04-technical/cms-research-2026-10-13.md`. The reply to Tyler is a Gmail draft on his thread, waiting on David's send. Next milestone: reply sent and TrustFlow's Webflow workspace open, target 2026-10-15.
 
 ## Next actions
-1. David: say yes to Webflow (Tyler's workspace, Premium plan) or name what still bothers him. On yes: the Webflow reply becomes the Gmail draft, the Squarespace draft is deleted, David sends, the message id goes in the comms log, D-004 flips to active (board card #1).
-2. Eli: pull the photo zip + logos into the shared drive and write `03-discovery/content-kit.md` from the paste-in prompt on board card #2 (not blocked on the ruling).
-3. Eli: build the site once Tyler's account exists (board card #3, blocked on 1).
-4. Answer Tyler's Google Business Profile question (hide the home address: a service-area business can) when the site goes live.
+1. David: send the Webflow reply to Tyler (Gmail draft on the thread), then file the sent message id in the comms log (board card #1).
+2. David or Michael: open TrustFlow's Webflow workspace (Freelancer plan, $16/mo yearly or $24 monthly, needed to stage more than 2 pages, bill the client and transfer a site with an active plan) and connect the Webflow MCP server to Claude Code (board card #4). Account creation and the card are a person's job, not Claude's.
+3. Eli: pull the photo zip + logos into the shared drive and write `03-discovery/content-kit.md` from the paste-in prompt on board card #2 (not blocked).
+4. Eli: build the site in Webflow from the content kit (board card #3: Claude Code + Webflow MCP scaffold, Designer polish, CMS for projects + testimonials, form with photo upload, then client payment + transfer to Tyler).
+5. Answer Tyler's Google Business Profile question (hide the home address: a service-area business can) when the site goes live.
 
 ## Open questions
-- Where is bespokecontractingllc.com registered (Squarespace Domains after the Google Domains move, or elsewhere)? Asked in the staged reply.
-- Webflow-via-MCP row of the research was still running at close-out; append it to `04-technical/cms-research-2026-10-13.md` when it lands (it does not change the recommendation).
+- Where is bespokecontractingllc.com registered (Squarespace Domains after the Google Domains move, or elsewhere)? Asked in the draft reply.
+- Premium ($25/$39) is the plan with CMS + form photo upload; if Tyler balks at the price, Basic ($15/$25) works with static galleries and no upload. Decide only if he asks.
+- Webflow transfer resets the form notification email and reCAPTCHA; one free client seat per site. Both go on the handoff checklist in `04-technical/` when the build starts.
 
 ## Vault map
 - `CLAUDE.md` — how to work in this vault: boundaries, precedence ladder, rituals. Read first.
