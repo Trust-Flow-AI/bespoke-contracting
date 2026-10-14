@@ -7,7 +7,7 @@
 
 ---
 
-## Status — updated 2026-10-14 (midday)
+## Status — updated 2026-10-14 (end of day)
 
 Opened at the 2026-10-08 meeting. Tyler answered all 12 pre-build questions, sent 6 testimonials, project notes and the photo zip on 2026-10-13 (digest: `03-discovery/2026-10-13-tyler-intake-answers.md`). On 2026-10-12 he asked what platform the site runs on and what it costs. David ruled the shape (D-003, 2026-10-13: product pilot, free to Tyler, self-edit and hand-off, no tail), then "b" (D-004, 2026-10-14: site #5 must be mostly Claude-built), then **Webflow in Tyler's own workspace on the Premium plan (D-004 update, 2026-10-14)**. Facts behind it: `04-technical/cms-research-2026-10-13.md`. The reply to Tyler went out 2026-10-14 5:18 PM CT (msg `1a13c7e9749ae882`); we wait on his answer about where the domain is registered. Next milestone: TrustFlow's Webflow workspace open and the MCP connected (card #4), target 2026-10-15.
 
