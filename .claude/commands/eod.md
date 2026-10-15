@@ -1,14 +1,16 @@
 ---
 description: Session-end ritual — trackers, decisions, captures, harvest, commit, push
 ---
-<!-- tfs: src=universal/commands/eod.md v=2 sha=3ba07fe79200 -->
+<!-- tfs: src=universal/commands/eod.md v=3 sha=8740c0b9e32c -->
 Run the session-end ritual (global process law; the repo's CLAUDE.md may add steps), in order:
 
 1. **Rewrite the tracker files to current truth — keep them LEAN.** (TASKS.md/STATUS.md, the
    PROJECT.md hub, or the issue board — whichever this repo uses.) Completed items move
    to `archive/`, never left inline. Every Done item carries evidence. If the repo tracks work
    in GitHub Issues instead, update every issue touched this session (evidence comment + column
-   move — no evidence comment, no close).
+   move — no evidence comment, no close). If a peer session is on this engagement or repo
+   (`ListAgents`), tell it before the push: a line changed in its repo, a shared path moved or
+   renamed, a D-number taken.
 2. **Log unlogged decisions** in `docs/decisions.md` (`D-###` entry, newest first, naming who
    decided). **Before allocating a number, check every ref, not just this working tree** — two
    sessions reaching for "the next number" is how duplicate D-numbers are born:

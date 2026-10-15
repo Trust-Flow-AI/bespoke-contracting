@@ -1,12 +1,12 @@
 # CLAUDE.md — bespoke-contracting
 
-<!-- tfs:begin doctrine src=doctrine/universal.md v=1 sha=d9abf8ce18f8 -->
+<!-- tfs:begin doctrine src=doctrine/universal.md v=2 sha=0a3b65b2d9ed -->
 ## How we work (TrustFlow universal doctrine)
 
 These rules apply in every TrustFlow / ForgeAhead repo. Project-specific sections below add to them; they never override them.
 
 ### Session ritual
-- **Start:** read this file, then the tracker (TASKS.md / STATUS.md / PROJECT.md — whichever this repo uses), then `git status` + `git log --oneline -3`. If a remote exists, `git pull --ff-only` before touching anything (unless this repo's own rules make pulling the user's call).
+- **Start:** read this file, then the tracker (TASKS.md / STATUS.md / PROJECT.md — whichever this repo uses), then `git status` + `git log --oneline -3`. If a remote exists, `git pull --ff-only` before touching anything (unless this repo's own rules make pulling the user's call). Then `ListAgents`; if a peer session is on this engagement or repo, send it one line: who you are, what you are on, what you will touch (the full protocol: Trustflow-OPs `docs/cross-session-collaboration-2026-10-15.md`, D-054).
 - **End:** run `/eod`. A session that skips the ritual leaves the repo lying about its own state.
 - Mid-session stray thought → `/capture`, then straight back to work. Weekly → `/integrity`. After any state-changing run → `/smoke`.
 

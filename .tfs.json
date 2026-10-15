@@ -24,8 +24,8 @@
     },
     ".claude/commands/eod.md": {
       "src": "universal/commands/eod.md",
-      "v": 2,
-      "sha": "3ba07fe79200"
+      "v": 3,
+      "sha": "8740c0b9e32c"
     },
     ".claude/commands/integrity.md": {
       "src": "universal/commands/integrity.md",
@@ -99,8 +99,8 @@
     },
     "CLAUDE.md#doctrine": {
       "src": "doctrine/universal.md",
-      "v": 1,
-      "sha": "d9abf8ce18f8"
+      "v": 2,
+      "sha": "0a3b65b2d9ed"
     },
     "CLAUDE.md#type": {
       "src": "templates/client-vault/claude-section.md",
