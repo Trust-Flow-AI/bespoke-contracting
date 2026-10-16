@@ -2,7 +2,7 @@
 description: File this session — comms log, decision log, status block, commit
 allowed-tools: Read, Edit, Write, Grep, Glob, Bash(git status:*), Bash(git diff:*), Bash(git add:*), Bash(git commit:*), Bash(git log:*), Bash(git branch:*), Bash(date:*), Bash(grep:*)
 ---
-<!-- tfs: src=templates/client-vault/commands/file.md v=1 sha=20883bf27e1e -->
+<!-- tfs: src=templates/client-vault/commands/file.md v=2 sha=5c1d511e6b40 -->
 Close out this working session. Records are a byproduct of work, not a chore. Do all four
 steps in order, and do not skip one because "nothing much happened."
 
@@ -14,6 +14,11 @@ append to `01-client/comms-log.md`, newest at bottom, in the house format: date 
 channel · from → to, then one paragraph of what it *means for us*, then every commitment made
 with its due date. A call or email with real substance gets its own digest under
 `01-client/calls/` or `03-discovery/`, cited from the log entry.
+For an email, search for its Gmail message id first: `grep -rn "<id>" 01-client/`. If the
+mailroom bot already wrote it (a block ending in a `<!-- mailroom:msg=<id>;… -->` marker), amend
+that block in place, keeping the marker line, and add what it means for us. Never write a second
+entry for the same email. Put the id in any entry you write yourself (as `msg <id>`), so the
+bot sees it was filed by hand and only adds a pointer.
 
 **2. Decision?**
 Anything now settled that was open, or any commitment we can no longer walk back, gets a

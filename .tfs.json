@@ -84,8 +84,8 @@
     },
     ".claude/commands/file.md": {
       "src": "templates/client-vault/commands/file.md",
-      "v": 1,
-      "sha": "20883bf27e1e"
+      "v": 2,
+      "sha": "5c1d511e6b40"
     },
     ".claude/commands/gate.md": {
       "src": "templates/client-vault/commands/gate.md",
