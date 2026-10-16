@@ -5,3 +5,5 @@
 |---|---|---|---|---|---|---|---|
 | 2026-10-08 | 1a11d3f031af5ac6 | David springer | "Website Pre Build" | bespoke 0.97 auto_apply | human-filed: 01-client/comms-log.md | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a11d3f031af5ac6/ | sha256:7049d249e121334de8a1f35fa8addb6d833b53427630555836cda2f0e300ac8a |
 <!-- mailroom:msg=1a11d3f031af5ac6;thread=1a11d290cb65a960;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a11d3f031af5ac6/;sha256=7049d249e121334de8a1f35fa8addb6d833b53427630555836cda2f0e300ac8a;conf=0.97;model=claude-sonnet-5;run=20261016T193001Z-788bfc -->
+| 2026-10-08 | 1a11db491b459b5c | David springer | "Re: Website Pre Build" | bespoke 0.50 auto_apply | human-filed: 01-client/comms-log.md | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a11db491b459b5c/ | sha256:327cd72ce793a765b29d6dfe7d3d1a2f06533233088d94204b6f76f30a560d83 |
+<!-- mailroom:msg=1a11db491b459b5c;thread=1a11d290cb65a960;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a11db491b459b5c/;sha256=327cd72ce793a765b29d6dfe7d3d1a2f06533233088d94204b6f76f30a560d83;conf=0.50;model=claude-sonnet-5;run=20261016T193001Z-788bfc -->
