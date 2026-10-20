@@ -4,6 +4,7 @@
 | # | date/time CT | from → to | msg id | raw path | sha256 | attachments |
 |---|---|---|---|---|---|---|
 | 1 | 2026-10-20 11:44 | Tyler Coffey → Elijah Christophersen | 1a15a334fdd8fc27 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a334fdd8fc27/ | 069914dbde75a50e8332a2201f3c2eb3891a293ab9156f192128eaca1e2effdd | — |
+| 2 | 2026-10-20 12:04 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a15a46169235dfc | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a46169235dfc/ | 4f7395366e0769074e549d8428128d354899da08f2c214aa3cab825ea957069d | — |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -17,3 +18,11 @@ Tyler Coffey reviewed the first draft of the Bespoke Contracting website and lik
 - Specify permissions needed for Tyler's site invite (owner eli; no due date)
 - Help connect calendar and analytics under Tyler's account (owner eli; no due date)
 <!-- mailroom:msg=1a15a334fdd8fc27;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a334fdd8fc27/;sha256=069914dbde75a50e8332a2201f3c2eb3891a293ab9156f192128eaca1e2effdd;conf=0.96;model=claude-sonnet-5;run=20261020T164501Z-093c7b -->
+
+## 2026-10-20 12:04 CT · Elijah Christophersen
+<!-- mailroom:section sent=2026-10-20T17:04:54.000Z -->
+Eli replied to Tyler confirming he can submit itemized edits whenever ready and that any background material Tyler provided does not have to appear on the site; Tyler should flag anything he wants pulled. Eli agreed to use individual invitations instead of shared passwords and listed exact access needed, all directed to elijah@trustflowai.com: Google Business Profile Manager access, pointing the Squarespace-managed domain bespokecontractingllc.com to Webflow, a new GA4 property for the domain with Eli as Editor, Google Search Console ownership (requiring a TXT record added at Squarespace), and a Cal.com account connected to Tyler's Google Calendar with Eli invited to the team so he can set up booking rules. Eli estimates items 3-5 take about 15 minutes. We are waiting on Tyler to grant these accesses and send his edit list.
+
+> Send the itemized edits whenever they're ready and I'll work through them.
+> I'll set up the booking rules from there.
+<!-- mailroom:msg=1a15a46169235dfc;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a46169235dfc/;sha256=4f7395366e0769074e549d8428128d354899da08f2c214aa3cab825ea957069d;conf=0.97;model=claude-sonnet-5;run=20261020T171500Z-df660e -->
