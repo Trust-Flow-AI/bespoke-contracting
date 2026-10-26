@@ -5,6 +5,7 @@
 |---|---|---|---|---|---|---|
 | 1 | 2026-10-20 11:44 | Tyler Coffey → Elijah Christophersen | 1a15a334fdd8fc27 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a334fdd8fc27/ | 069914dbde75a50e8332a2201f3c2eb3891a293ab9156f192128eaca1e2effdd | — |
 | 2 | 2026-10-20 12:04 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a15a46169235dfc | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a46169235dfc/ | 4f7395366e0769074e549d8428128d354899da08f2c214aa3cab825ea957069d | — |
+| 4 | 2026-10-26 16:06 | Tyler Coffey → Elijah Christophersen | 1a17a09aa25833e8 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a09aa25833e8/ | 33a1809be8f7760ba50da559d8d64840f8b4656d91d22561edd948b41de17fc3 | — |
 | 3 | 2026-10-26 16:12 | Elijah Christophersen → Tyler Coffey | 1a17a0f3eed196e3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a0f3eed196e3/ | 78eee5977564e867b4da19d67d4ba392ed76ee24db37a06bb0683476ba24c4ef | — |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
@@ -27,6 +28,11 @@ Eli replied to Tyler confirming he can submit itemized edits whenever ready and 
 > Send the itemized edits whenever they're ready and I'll work through them.
 > I'll set up the booking rules from there.
 <!-- mailroom:msg=1a15a46169235dfc;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a46169235dfc/;sha256=4f7395366e0769074e549d8428128d354899da08f2c214aa3cab825ea957069d;conf=0.97;model=claude-sonnet-5;run=20261020T171500Z-df660e -->
+
+## 2026-10-26 16:06 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-10-26T21:06:29.000Z -->
+Tyler Coffey tells David and Eli he is still compiling his itemized, page-by-page edit list for the Bespoke Contracting website first draft (wording, project descriptions, and photo placement need revisions). He had hoped to finish review over the weekend but could not. He expects to send the full list sometime this week. No new access grants, commitments, or action items from our side are introduced; we remain waiting on the account access invitations and the edit list referenced in prior messages.</summary> <parameter name="topic_shift">0.
+<!-- mailroom:msg=1a17a09aa25833e8;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a09aa25833e8/;sha256=33a1809be8f7760ba50da559d8d64840f8b4656d91d22561edd948b41de17fc3;conf=1.00;model=claude-sonnet-5;run=20261026T211501Z-c78951 -->
 
 ## 2026-10-26 16:12 CT · Elijah Christophersen
 <!-- mailroom:section sent=2026-10-26T21:12:51.000Z -->
