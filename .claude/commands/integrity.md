@@ -1,7 +1,7 @@
 ---
 description: Weekly 10-minute integrity pass (includes template-drift check)
 ---
-<!-- tfs: src=universal/commands/integrity.md v=3 sha=b8f6ea46b0d5 -->
+<!-- tfs: src=universal/commands/integrity.md v=4 sha=4113b0cd2d94 -->
 Run the weekly integrity pass. Report findings + fixes, then log the pass as a dated
 `docs/decisions.md` line.
 
@@ -11,12 +11,19 @@ Run the weekly integrity pass. Report findings + fixes, then log the pass as a d
   checks this repo has not turned on (`optInChecks` in `.tfs.json`). Meta-repo not on this
   machine → **N/A-BLOCKED**, never a silent pass. The points below are the judgment calls the
   script cannot make.
+- **Findings become cards.** Every finding that needs action gets a board card inside the pass
+  (`gh issue create --label task`, an owner, the TickTick mirror where the repo keeps one); the
+  dated decisions line cites the card numbers. A line alone is forgotten the same hour
+  (Trustflow-OPs, 2026-10-27).
 - **The tracker matches reality** (TASKS.md / PROJECT.md / the issue board) — no zombie
   in-progress items, one owner per claimed task, every Done/closed item has evidence, no
   capture open past one session.
 - **STATUS.md** (if present) contains nothing stale-but-undated; the file stays lean (archive
   dead weight).
-- **docs/decisions.md** captured the week's real decisions (`D-###`, dated, naming who).
+- **docs/decisions.md** captured the week's real decisions (`D-###`, dated, naming who). Every
+  new entry that says something is **not on file** is checked against the ledger it names
+  before it is logged; when a recollection contradicts a dated record, the record wins until
+  the evidence is read (Trustflow-OPs, 2026-10-12).
 - **No contradictions** between the tracker / STATUS / CLAUDE.md / docs plans.
 - **Nothing in the repo that shouldn't be** (secrets, dumps, binaries, `.env`) — spot-check
   `git ls-files`.
@@ -42,3 +49,7 @@ Run the weekly integrity pass. Report findings + fixes, then log the pass as a d
 
 The repo's own `/integrity` additions (if its CLAUDE.md defines any) run after this — they
 carry the project-specific tripwires.
+
+**Several repos from one session** (the lobby sweep): run the pass per repo in workspace-map
+order, one dated decisions line per repo, this session's own repo last; never pipe the check
+front through `tail` or `head`.

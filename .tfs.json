@@ -24,13 +24,13 @@
     },
     ".claude/commands/eod.md": {
       "src": "universal/commands/eod.md",
-      "v": 3,
-      "sha": "8740c0b9e32c"
+      "v": 4,
+      "sha": "45a84db9bbf1"
     },
     ".claude/commands/integrity.md": {
       "src": "universal/commands/integrity.md",
-      "v": 3,
-      "sha": "b8f6ea46b0d5"
+      "v": 4,
+      "sha": "4113b0cd2d94"
     },
     ".claude/commands/smoke.md": {
       "src": "universal/commands/smoke.md",
@@ -39,13 +39,13 @@
     },
     ".claude/commands/sync-template.md": {
       "src": "universal/commands/sync-template.md",
-      "v": 1,
-      "sha": "227bffb332fe"
+      "v": 2,
+      "sha": "b91b65566f73"
     },
     ".claude/skills/worktree-mechanics/SKILL.md": {
       "src": "universal/skills/worktree-mechanics/SKILL.md",
-      "v": 1,
-      "sha": "44e54a8dff23"
+      "v": 2,
+      "sha": "5037cdbd84b4"
     },
     ".gitignore": {
       "src": "templates/_shared/gitignore.tpl",
@@ -77,35 +77,35 @@
       "v": 2,
       "sha": "46881c200ca1"
     },
-    ".claude/commands/brief.md": {
-      "src": "templates/client-vault/commands/brief.md",
-      "v": 1,
-      "sha": "4536a50c2659"
-    },
     ".claude/commands/file.md": {
       "src": "templates/client-vault/commands/file.md",
-      "v": 2,
-      "sha": "5c1d511e6b40"
+      "v": 3,
+      "sha": "6ae9faca6aaf"
     },
     ".claude/commands/gate.md": {
       "src": "templates/client-vault/commands/gate.md",
-      "v": 1,
-      "sha": "a2996603ccd9"
-    },
-    ".claude/commands/lint.md": {
-      "src": "templates/client-vault/commands/lint.md",
-      "v": 1,
-      "sha": "11af777512ee"
+      "v": 2,
+      "sha": "7b7a5422e51e"
     },
     "CLAUDE.md#doctrine": {
       "src": "doctrine/universal.md",
-      "v": 2,
-      "sha": "0a3b65b2d9ed"
+      "v": 3,
+      "sha": "99ff8bb3a3a2"
     },
     "CLAUDE.md#type": {
       "src": "templates/client-vault/claude-section.md",
-      "v": 2,
-      "sha": "b4df65ace73c"
+      "v": 3,
+      "sha": "8ad203fcb45f"
+    },
+    ".claude/skills/handoff-kit/SKILL.md": {
+      "src": "universal/skills/handoff-kit/SKILL.md",
+      "v": 1,
+      "sha": "a1ccf6fc0bcf"
+    },
+    ".claude/skills/shell-and-git-traps/SKILL.md": {
+      "src": "universal/skills/shell-and-git-traps/SKILL.md",
+      "v": 1,
+      "sha": "9a5f332c2bfd"
     }
   },
   "steps": {

@@ -2,11 +2,12 @@
 description: File this session — comms log, decision log, status block, commit
 allowed-tools: Read, Edit, Write, Grep, Glob, Bash(git status:*), Bash(git diff:*), Bash(git add:*), Bash(git commit:*), Bash(git log:*), Bash(git branch:*), Bash(date:*), Bash(grep:*)
 ---
-<!-- tfs: src=templates/client-vault/commands/file.md v=2 sha=5c1d511e6b40 -->
+<!-- tfs: src=templates/client-vault/commands/file.md v=3 sha=6ae9faca6aaf -->
 Close out this working session. Records are a byproduct of work, not a chore. Do all four
 steps in order, and do not skip one because "nothing much happened."
 
-Today is !`date +%Y-%m-%d`.
+Now is !`date '+%Y-%m-%d %H:%M %Z'`. Every time written into an entry this session is read from
+that clock at the moment of writing, never typed from memory or an estimate: a stamp is a fact.
 
 **1. Client touch?**
 If anything went to or came from the client's people (contacts in `PROJECT.md`) this session,
@@ -31,7 +32,11 @@ git branch -a
 grep -oE '^- \*\*D-[0-9]{3}' docs/decisions.md | head -5
 ```
 Two parallel sessions both reaching for "the next number" is how duplicate D-numbers are born.
-If any branch holds unmerged D-numbers, say so and stop before writing. New entry only
+If any branch holds unmerged D-numbers, say so and stop before writing. Run the check **after
+the pull and immediately before writing**, and read the newest entry at that moment: a peer
+session may have taken the number since you first looked (name yours to it over the channel).
+Re-read any PROJECT.md or comms-log line you are about to change after the pull as well; a
+pre-written edit asserts on the old line. New entry only
 (newest first), never edit an existing one. Amendments are `**D-0NN update · <date> · …**`.
 Status is one of `active | PROPOSED | RESOLVED | recorded fact | SPENT`.
 

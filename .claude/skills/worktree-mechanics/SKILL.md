@@ -2,7 +2,7 @@
 name: worktree-mechanics
 description: How to create, finish, and clean up git worktrees in this repo — the two sanctioned layouts, the finish sequence, and the Windows long-path removal trap. Use when adding, listing, merging, or removing a worktree.
 ---
-<!-- tfs: src=universal/skills/worktree-mechanics/SKILL.md v=1 sha=44e54a8dff23 -->
+<!-- tfs: src=universal/skills/worktree-mechanics/SKILL.md v=2 sha=5037cdbd84b4 -->
 
 # Worktree mechanics
 
@@ -19,6 +19,20 @@ Run `git worktree list` first — the main working tree counts as a session's tr
 manual worktree: from the main tree `git pull --ff-only` → `git merge <branch>` → `git push` →
 `git worktree remove …` → `git branch -d <branch>`. `git worktree prune` if a folder was deleted
 by hand.
+
+## Parking a branch on purpose
+
+A branch that waits on a go (a phase built ahead of its soak week, a research spike) is parked,
+not orphaned, with one tracker line — STATUS.md for an automation repo, TASKS.md for generic,
+PROJECT.md for a vault:
+
+```
+- parked: <branch> — <why> — until <date or event>
+```
+
+`check.mjs` C7 reads that line and lists the branch as `parked (noted)` instead of warning; the
+line goes when the branch merges or dies (`/eod` step 7). A branch with no such line is an
+orphan: merge it or delete it.
 
 ## Before removing anything
 
