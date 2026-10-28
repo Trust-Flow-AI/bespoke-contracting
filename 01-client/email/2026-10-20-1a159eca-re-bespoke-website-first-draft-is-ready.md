@@ -31,7 +31,7 @@ Eli replied to Tyler confirming he can submit itemized edits whenever ready and 
 
 ## 2026-10-26 16:06 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-26T21:06:29.000Z -->
-Tyler Coffey tells David and Eli he is still compiling his itemized, page-by-page edit list for the Bespoke Contracting website first draft (wording, project descriptions, and photo placement need revisions). He had hoped to finish review over the weekend but could not. He expects to send the full list sometime this week. No new access grants, commitments, or action items from our side are introduced; we remain waiting on the account access invitations and the edit list referenced in prior messages.</summary> <parameter name="topic_shift">0.
+Tyler Coffey tells David and Eli he is still compiling his itemized, page-by-page edit list for the Bespoke Contracting website first draft (wording, project descriptions, and photo placement need revisions). He had hoped to finish review over the weekend but could not. He expects to send the full list sometime this week. No new access grants, commitments, or action items from our side are introduced; we remain waiting on the account access invitations and the edit list referenced in prior messages.
 <!-- mailroom:msg=1a17a09aa25833e8;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a09aa25833e8/;sha256=33a1809be8f7760ba50da559d8d64840f8b4656d91d22561edd948b41de17fc3;conf=1.00;model=claude-sonnet-5;run=20261026T211501Z-c78951 -->
 
 ## 2026-10-26 16:12 CT · Elijah Christophersen
