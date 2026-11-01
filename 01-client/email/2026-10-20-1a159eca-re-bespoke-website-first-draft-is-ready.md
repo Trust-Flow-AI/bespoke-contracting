@@ -7,6 +7,7 @@
 | 2 | 2026-10-20 12:04 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a15a46169235dfc | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a46169235dfc/ | 4f7395366e0769074e549d8428128d354899da08f2c214aa3cab825ea957069d | — |
 | 4 | 2026-10-26 16:06 | Tyler Coffey → Elijah Christophersen | 1a17a09aa25833e8 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a09aa25833e8/ | 33a1809be8f7760ba50da559d8d64840f8b4656d91d22561edd948b41de17fc3 | — |
 | 3 | 2026-10-26 16:12 | Elijah Christophersen → Tyler Coffey | 1a17a0f3eed196e3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a0f3eed196e3/ | 78eee5977564e867b4da19d67d4ba392ed76ee24db37a06bb0683476ba24c4ef | — |
+| 6 | 2026-11-01 00:39 | Tyler Coffey → Elijah Christophersen | 1a1959f300bdcdc8 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1959f300bdcdc8/ | d27480afeacba871625ac7c616b64f422cf8999aeed7fede6092dd50ed53607c | Bespoke_Website_Copy.json, Bespoke_Website_Editor_Brief.pdf |
 | 5 | 2026-11-01 00:51 | Tyler Coffey → Elijah Christophersen | 1a195aa3c19372b3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a195aa3c19372b3/ | 13cc55f77fc06e91bd221b57714baac36ca919a85f3d7e7e5d8151f4b8255407 | Bespoke_Website_Changes_for_David_and_Elijah.pdf |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
@@ -39,6 +40,20 @@ Tyler Coffey tells David and Eli he is still compiling his itemized, page-by-pag
 <!-- mailroom:section sent=2026-10-26T21:12:51.000Z -->
 Eli sent a short acknowledgment to Tyler Coffey thanking him for an update, with David cc'd. No new information, commitments, or action items are introduced beyond the prior thread, which still awaits Tyler granting the requested account accesses and sending his itemized edit list for the Bespoke Contracting website draft.
 <!-- mailroom:msg=1a17a0f3eed196e3;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a0f3eed196e3/;sha256=78eee5977564e867b4da19d67d4ba392ed76ee24db37a06bb0683476ba24c4ef;conf=0.97;model=claude-sonnet-5;run=20261026T211501Z-c78951 -->
+
+## 2026-11-01 00:39 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-11-01T05:39:30.000Z -->
+Tyler Coffey reviewed the Bespoke Contracting website draft, likes the design and page structure, and wants to keep it. His edits focus on wording matching Bespoke's voice, matching photos to the right projects, and clarifying how homeowners request an estimate. He attached Bespoke_Website_Copy.json (final wording by page) and a three-page Bespoke_Website_Editor_Brief.pdf (editing instructions only); neither file could be extracted, so specific edits are not on file. He asks for an updated preview once edits are made and before launch, so he can check photos and city labels on his phone and test the estimate form once connected.
+
+> The three-page PDF explains what to change, and the JSON file contains the wording I'd like published, organized by page.
+> Once the edits are in, could you send me an updated preview before launch?
+
+**Action items**
+- Apply Tyler's edits from JSON and PDF to site wording and photos (owner eli; no due date)
+- Send Tyler an updated preview before launch (owner eli; due not on file (sender wrote "before launch"))
+
+**Not on file:** Specific edit list content in Bespoke_Website_Copy.json; Specific instructions in Bespoke_Website_Editor_Brief.pdf
+<!-- mailroom:msg=1a1959f300bdcdc8;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1959f300bdcdc8/;sha256=d27480afeacba871625ac7c616b64f422cf8999aeed7fede6092dd50ed53607c;conf=0.97;model=claude-sonnet-5;run=20261101T063005Z-266283 -->
 
 ## 2026-11-01 00:51 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-11-01T05:51:35.000Z -->
