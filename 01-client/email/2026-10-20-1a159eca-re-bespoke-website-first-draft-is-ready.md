@@ -7,6 +7,7 @@
 | 2 | 2026-10-20 12:04 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a15a46169235dfc | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a15a46169235dfc/ | 4f7395366e0769074e549d8428128d354899da08f2c214aa3cab825ea957069d | — |
 | 4 | 2026-10-26 16:06 | Tyler Coffey → Elijah Christophersen | 1a17a09aa25833e8 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a09aa25833e8/ | 33a1809be8f7760ba50da559d8d64840f8b4656d91d22561edd948b41de17fc3 | — |
 | 3 | 2026-10-26 16:12 | Elijah Christophersen → Tyler Coffey | 1a17a0f3eed196e3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a0f3eed196e3/ | 78eee5977564e867b4da19d67d4ba392ed76ee24db37a06bb0683476ba24c4ef | — |
+| 5 | 2026-11-01 00:51 | Tyler Coffey → Elijah Christophersen | 1a195aa3c19372b3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a195aa3c19372b3/ | 13cc55f77fc06e91bd221b57714baac36ca919a85f3d7e7e5d8151f4b8255407 | Bespoke_Website_Changes_for_David_and_Elijah.pdf |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -38,3 +39,15 @@ Tyler Coffey tells David and Eli he is still compiling his itemized, page-by-pag
 <!-- mailroom:section sent=2026-10-26T21:12:51.000Z -->
 Eli sent a short acknowledgment to Tyler Coffey thanking him for an update, with David cc'd. No new information, commitments, or action items are introduced beyond the prior thread, which still awaits Tyler granting the requested account accesses and sending his itemized edit list for the Bespoke Contracting website draft.
 <!-- mailroom:msg=1a17a0f3eed196e3;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a0f3eed196e3/;sha256=78eee5977564e867b4da19d67d4ba392ed76ee24db37a06bb0683476ba24c4ef;conf=0.97;model=claude-sonnet-5;run=20261026T211501Z-c78951 -->
+
+## 2026-11-01 00:51 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-11-01T05:51:35.000Z -->
+Tyler Coffey sent a single consolidated PDF (Bespoke_Website_Changes_for_David_and_Elijah.pdf) replacing his earlier attachments, with changes organized by website page. He says shaded boxes are instructions for the team and the included wording is ready to use as-is. Page 2 reportedly links to two companies he likes, with notes on what he likes about each, for reference. He is waiting on the next draft reflecting these changes. The PDF itself could not be extracted, so specific edits are not on file. This fulfills his earlier promise to send an itemized edit list for the Bespoke Contracting website build.
+
+> I've attached one PDF with the changes organized by website page.
+
+**Action items**
+- Incorporate Tyler's itemized PDF edits into next draft (owner eli; no due date)
+
+**Not on file:** Specific content of the attached PDF (extraction failed); Names of the two companies referenced on page 2
+<!-- mailroom:msg=1a195aa3c19372b3;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a195aa3c19372b3/;sha256=13cc55f77fc06e91bd221b57714baac36ca919a85f3d7e7e5d8151f4b8255407;conf=0.97;model=claude-sonnet-5;run=20261101T060002Z-95b35e -->
