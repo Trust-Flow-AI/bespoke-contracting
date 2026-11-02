@@ -89,8 +89,8 @@
     },
     "CLAUDE.md#doctrine": {
       "src": "doctrine/universal.md",
-      "v": 3,
-      "sha": "99ff8bb3a3a2"
+      "v": 4,
+      "sha": "4fcab1dd7b6f"
     },
     "CLAUDE.md#type": {
       "src": "templates/client-vault/claude-section.md",
@@ -99,8 +99,8 @@
     },
     ".claude/skills/handoff-kit/SKILL.md": {
       "src": "universal/skills/handoff-kit/SKILL.md",
-      "v": 1,
-      "sha": "a1ccf6fc0bcf"
+      "v": 2,
+      "sha": "79cba65c5b5b"
     },
     ".claude/skills/shell-and-git-traps/SKILL.md": {
       "src": "universal/skills/shell-and-git-traps/SKILL.md",

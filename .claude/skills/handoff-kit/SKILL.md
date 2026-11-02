@@ -2,7 +2,7 @@
 name: handoff-kit
 description: How to hand a build or a week of coverage to a teammate's Claude Code session so it runs without you — brief on a branch, kickoff prompt, recon map, break-it pass, sandbox shipped, board card made, re-runnable kit. Use when handing work to Eli, Aaron or a cover session, or when a reviewer steps back.
 ---
-<!-- tfs: src=universal/skills/handoff-kit/SKILL.md v=1 sha=a1ccf6fc0bcf -->
+<!-- tfs: src=universal/skills/handoff-kit/SKILL.md v=2 sha=79cba65c5b5b -->
 
 # Handoff kit
 
@@ -13,9 +13,11 @@ comes back (sources: trustflow-systems D-032).
    the rails, who rules what. The handoff email or card points at it; nothing is pasted, so
    there is one copy (genx-fire-sprinkler D-006).
 2. **A kickoff prompt** the assignee pastes into their own session:
-   `docs/<topic>/KICKOFF-PROMPT.md` with staged stops ("stop here and show David"), hard
-   limits, the forbidden commands by name (the production deploy, the live-store write), and
-   the finish line in one sentence.
+   `docs/<topic>/KICKOFF-PROMPT.md` with staged notices ("text David one line here, then
+   continue"; doctrine law 9), a hard stop only for items on the David's-yes list (HQ D-072),
+   hard limits, the forbidden commands by name (the production deploy, the live-store write),
+   and the finish line in one sentence. The prompt makes Claude the assignee's design partner:
+   it reads the record first, offers designs with trade-offs, and pushes back.
 3. **A recon map** of the repo for the work: `docs/<topic>/recon/` with file:line references for
    everything the kit touches, so the assignee's session reads instead of guessing.
 4. **A break-it pass:** before the kit goes, a fresh agent with no context follows the prompt
