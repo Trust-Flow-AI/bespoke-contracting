@@ -9,6 +9,7 @@
 | 3 | 2026-10-26 16:12 | Elijah Christophersen → Tyler Coffey | 1a17a0f3eed196e3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/10/1a17a0f3eed196e3/ | 78eee5977564e867b4da19d67d4ba392ed76ee24db37a06bb0683476ba24c4ef | — |
 | 6 | 2026-11-01 00:39 | Tyler Coffey → Elijah Christophersen | 1a1959f300bdcdc8 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1959f300bdcdc8/ | d27480afeacba871625ac7c616b64f422cf8999aeed7fede6092dd50ed53607c | Bespoke_Website_Copy.json, Bespoke_Website_Editor_Brief.pdf |
 | 5 | 2026-11-01 00:51 | Tyler Coffey → Elijah Christophersen | 1a195aa3c19372b3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a195aa3c19372b3/ | 13cc55f77fc06e91bd221b57714baac36ca919a85f3d7e7e5d8151f4b8255407 | Bespoke_Website_Changes_for_David_and_Elijah.pdf |
+| 7 | 2026-11-04 15:51 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a1a88c2c11e60a1 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1a88c2c11e60a1/ | 285eb5bbb68198e66fe0c65ccf2e233ee821b5d10269b6d0796c1c33c78c57b7 | — |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -66,3 +67,11 @@ Tyler Coffey sent a single consolidated PDF (Bespoke_Website_Changes_for_David_a
 
 **Not on file:** Specific content of the attached PDF (extraction failed); Names of the two companies referenced on page 2
 <!-- mailroom:msg=1a195aa3c19372b3;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a195aa3c19372b3/;sha256=13cc55f77fc06e91bd221b57714baac36ca919a85f3d7e7e5d8151f4b8255407;conf=0.97;model=claude-sonnet-5;run=20261101T060002Z-95b35e -->
+
+## 2026-11-04 15:51 CT · Elijah Christophersen
+<!-- mailroom:section sent=2026-11-04T21:51:48.000Z -->
+Eli updated the Bespoke Contracting website preview to incorporate Tyler's PDF edits: menu/footer reordered, "Composite & PVC" renamed "Materials & Railings" with comparison tables, all buttons now say "Request a free ballpark" with forms ending in "Send project request," the public calendar removed, all service, project, service-area, About, FAQ (19 questions) and blog pages updated with Tyler's exact wording and photo placement, project locations shown at city level only, the firepit project hidden until Tyler says otherwise, and warranty/founding wording matched. Eli still needs Tyler to send the dropdown option lists (project type, timeline) to replace placeholders, and asks Tyler to review the privacy page wording and check the preview on his phone, flagging anything off.
+
+> I used placeholders. Send me the lists you want and I will swap them in.
+> Reply with anything that still looks off and I will fix it.
+<!-- mailroom:msg=1a1a88c2c11e60a1;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1a88c2c11e60a1/;sha256=285eb5bbb68198e66fe0c65ccf2e233ee821b5d10269b6d0796c1c33c78c57b7;conf=1.00;model=claude-sonnet-5;run=20261104T221503Z-008a72 -->
