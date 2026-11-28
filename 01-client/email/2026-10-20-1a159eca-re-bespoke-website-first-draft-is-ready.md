@@ -10,6 +10,7 @@
 | 6 | 2026-11-01 00:39 | Tyler Coffey → Elijah Christophersen | 1a1959f300bdcdc8 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1959f300bdcdc8/ | d27480afeacba871625ac7c616b64f422cf8999aeed7fede6092dd50ed53607c | Bespoke_Website_Copy.json, Bespoke_Website_Editor_Brief.pdf |
 | 5 | 2026-11-01 00:51 | Tyler Coffey → Elijah Christophersen | 1a195aa3c19372b3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a195aa3c19372b3/ | 13cc55f77fc06e91bd221b57714baac36ca919a85f3d7e7e5d8151f4b8255407 | Bespoke_Website_Changes_for_David_and_Elijah.pdf |
 | 7 | 2026-11-04 15:51 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a1a88c2c11e60a1 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1a88c2c11e60a1/ | 285eb5bbb68198e66fe0c65ccf2e233ee821b5d10269b6d0796c1c33c78c57b7 | — |
+| 8 | 2026-11-27 22:33 | Tyler Coffey → Elijah Christophersen | 1a2206e3dd1f691a | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a2206e3dd1f691a/ | 5bbf938f535c2f28bba2de0a1ae3e1e48871fce130fe38b34bdedff335c11297 | — |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -75,3 +76,17 @@ Eli updated the Bespoke Contracting website preview to incorporate Tyler's PDF e
 > I used placeholders. Send me the lists you want and I will swap them in.
 > Reply with anything that still looks off and I will fix it.
 <!-- mailroom:msg=1a1a88c2c11e60a1;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1a88c2c11e60a1/;sha256=285eb5bbb68198e66fe0c65ccf2e233ee821b5d10269b6d0796c1c33c78c57b7;conf=1.00;model=claude-sonnet-5;run=20261104T221503Z-008a72 -->
+
+## 2026-11-27 22:33 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-11-28T04:33:17.000Z -->
+Tyler apologizes for the delay (busy with school and finishing a porch project) and resumes the website review. He will check the updated draft, including on his phone, and send back the dropdown option lists (project type, timeline) and feedback on the privacy page that Eli had requested. He also wants to add a newly completed porch project with photos and a new Google review; since the porch will be stained in spring, he suggests using current photos and updating them later. He reaffirms he's committed to getting the site finished. No new access grants or files were sent in this message.
+
+> I'll check the updated draft, including on my phone, and get back to you with the dropdown options and any feedback on the privacy page.
+> I also have another completed porch project with photos and a new Google review that I'd like to add.
+
+**Action items**
+- Await Tyler's dropdown options and privacy page feedback (owner unassigned; no due date)
+- Prepare to add new porch project photos and Google review (owner unassigned; no due date)
+
+**Not on file:** Dropdown option lists for project type and timeline; Specific privacy page feedback; Photos and Google review for the new porch project
+<!-- mailroom:msg=1a2206e3dd1f691a;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a2206e3dd1f691a/;sha256=5bbf938f535c2f28bba2de0a1ae3e1e48871fce130fe38b34bdedff335c11297;conf=1.00;model=claude-sonnet-5;run=20261128T050017Z-54b575 -->
