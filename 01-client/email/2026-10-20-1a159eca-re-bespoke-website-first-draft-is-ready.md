@@ -11,6 +11,7 @@
 | 5 | 2026-11-01 00:51 | Tyler Coffey → Elijah Christophersen | 1a195aa3c19372b3 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a195aa3c19372b3/ | 13cc55f77fc06e91bd221b57714baac36ca919a85f3d7e7e5d8151f4b8255407 | Bespoke_Website_Changes_for_David_and_Elijah.pdf |
 | 7 | 2026-11-04 15:51 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a1a88c2c11e60a1 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1a88c2c11e60a1/ | 285eb5bbb68198e66fe0c65ccf2e233ee821b5d10269b6d0796c1c33c78c57b7 | — |
 | 8 | 2026-11-27 22:33 | Tyler Coffey → Elijah Christophersen | 1a2206e3dd1f691a | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a2206e3dd1f691a/ | 5bbf938f535c2f28bba2de0a1ae3e1e48871fce130fe38b34bdedff335c11297 | — |
+| 9 | 2026-11-27 23:16 | Tyler Coffey → Elijah Christophersen | 1a22095731b8020e | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22095731b8020e/ | 44a42f968597a6d9bbe058c0d720ea6b69ab4a33e272a4b25f1d064c5a772936 | Bespoke_Website_Round_2_Edits.pdf |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -90,3 +91,20 @@ Tyler apologizes for the delay (busy with school and finishing a porch project) 
 
 **Not on file:** Dropdown option lists for project type and timeline; Specific privacy page feedback; Photos and Google review for the new porch project
 <!-- mailroom:msg=1a2206e3dd1f691a;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a2206e3dd1f691a/;sha256=5bbf938f535c2f28bba2de0a1ae3e1e48871fce130fe38b34bdedff335c11297;conf=1.00;model=claude-sonnet-5;run=20261128T050017Z-54b575 -->
+
+## 2026-11-27 23:16 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-11-28T05:16:06.000Z -->
+Tyler reviewed round 2 of the Bespoke Contracting site and says it is much improved; he wants to keep the current design and most wording. His main requested change is on the homepage: show the work first, then give an easy way to contact without requiring the full street address upfront. He attached Bespoke_Website_Round_2_Edits.pdf with the dropdown option lists, privacy page notes, and specific photo/wording changes, but the PDF could not be extracted so those details are not on file. He plans to photograph his newly finished front porch on 2026-11-28 and send those photos plus a new Google review separately, wanting it featured as-is now with photo updates after spring staining. He asks us to send an updated preview once his edits are incorporated and to report how the request-form test went.
+
+> I'm planning to photograph the front porch I just finished tomorrow. I'll send those photos separately with the homeowner's Google review.
+> Once the edits are in, please send me the updated preview and let me know how the request-form test went on your end.
+> let me know how the request-form test went on your end
+
+**Action items**
+- Send Tyler the updated website preview after edits (owner eli; no due date)
+- Report status of the request-form test to Tyler (owner eli; no due date)
+- Update homepage to show work first, then a low-friction contact option (owner eli; no due date)
+- Apply PDF edits: dropdowns, privacy page notes, photo/wording changes (owner eli; no due date)
+
+**Not on file:** Specific contents of Bespoke_Website_Round_2_Edits.pdf (dropdown choices, privacy page notes, photo/wording changes) could not be extracted
+<!-- mailroom:msg=1a22095731b8020e;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22095731b8020e/;sha256=44a42f968597a6d9bbe058c0d720ea6b69ab4a33e272a4b25f1d064c5a772936;conf=0.98;model=claude-sonnet-5;run=20261128T053026Z-e472f2 -->
