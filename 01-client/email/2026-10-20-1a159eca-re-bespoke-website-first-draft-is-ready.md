@@ -14,6 +14,7 @@
 | 9 | 2026-11-27 23:16 | Tyler Coffey → Elijah Christophersen | 1a22095731b8020e | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22095731b8020e/ | 44a42f968597a6d9bbe058c0d720ea6b69ab4a33e272a4b25f1d064c5a772936 | Bespoke_Website_Round_2_Edits.pdf |
 | 10 | 2026-11-28 01:51 | Tyler Coffey → Elijah Christophersen | 1a221234f2b8c74d | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a221234f2b8c74d/ | 2bff18627e4125dabb5e926c3af8901296427c67c6863b1f30de36b626511ab5 | Bespoke_Deck_Feature_Photos_for_Elijah.zip, Screenshot_2026-11-28_012746.png, Screenshot_2026-11-28_012910.png |
 | 11 | 2026-11-28 13:48 | Tyler Coffey → Elijah Christophersen | 1a223b3f502ca7a5 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223b3f502ca7a5/ | c94d1069d70d5df59868bc02edf1df7d987c16c5c6d027b57c774e9c5c849afa | Bespoke_New_Front_Porch_Photos_and_Review_6_.zip |
+| 12 | 2026-11-28 15:07 | Tyler Coffey → Elijah Christophersen | 1a223fc2b99df917 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223fc2b99df917/ | aaae79af621e0f7ecd72bbd5a49ed81b08fb1ac5e42487dddce19c8b96274939 | Bespoke_Midtown_Staircase_Four_Views_6_.zip |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -144,3 +145,18 @@ Tyler sent a zip (Bespoke_New_Front_Porch_Photos_and_Review_6_.zip) with seven n
 
 **Not on file:** Contents of Bespoke_New_Front_Porch_Photos_and_Review_6_.zip (seven numbered photos, project description, Google review text) not extracted
 <!-- mailroom:msg=1a223b3f502ca7a5;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223b3f502ca7a5/;sha256=c94d1069d70d5df59868bc02edf1df7d987c16c5c6d027b57c774e9c5c849afa;conf=0.97;model=claude-sonnet-5;run=20261128T200014Z-e236fe -->
+
+## 2026-11-28 15:07 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-11-28T21:07:07.000Z -->
+Tyler sent a fourth and final (for this round) email with a ZIP (Bespoke_Midtown_Staircase_Four_Views_6_.zip) containing four photos taken from the same driveway angle showing the Midtown staircase rising to the third-story loft, plus revised copy and placement notes. He wants the project page to lead with a full-height finished shot, show the four stages together, and close with the owner's story of naming it "Stairway to Heaven." This ZIP replaces his earlier staircase notes; his other three emails (edits PDF, deck add-on photos, new front porch ZIP) still stand. He clarifies the Pexels deck stock photos need no "Design Example" label since they are royalty free placeholders. He asks for just one consolidated preview link once all edits are incorporated, no need to reply to each email separately. ZIP contents were not extracted.
+
+> I promise this is the last batch from me for this round.
+> Also, because they are royalty free, there is no need to include "Design Example" under those pictures.
+> No need to reply to each email separately. One link to the updated preview when it's ready is perfect.
+
+**Action items**
+- Drop 'Design Example' label from Pexels deck add-on photos (owner eli; no due date)
+- Send Tyler one consolidated preview link once edits are in (owner eli; no due date)
+
+**Not on file:** Specific photo contents of Bespoke_Midtown_Staircase_Four_Views_6_.zip (not extracted); Exact revised copy/placement notes inside the ZIP; 1 item(s) failed verification and were removed
+<!-- mailroom:msg=1a223fc2b99df917;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223fc2b99df917/;sha256=aaae79af621e0f7ecd72bbd5a49ed81b08fb1ac5e42487dddce19c8b96274939;conf=0.98;model=claude-sonnet-5;run=20261128T213017Z-663326 -->
