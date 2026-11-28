@@ -12,6 +12,7 @@
 | 7 | 2026-11-04 15:51 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a1a88c2c11e60a1 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a1a88c2c11e60a1/ | 285eb5bbb68198e66fe0c65ccf2e233ee821b5d10269b6d0796c1c33c78c57b7 | — |
 | 8 | 2026-11-27 22:33 | Tyler Coffey → Elijah Christophersen | 1a2206e3dd1f691a | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a2206e3dd1f691a/ | 5bbf938f535c2f28bba2de0a1ae3e1e48871fce130fe38b34bdedff335c11297 | — |
 | 9 | 2026-11-27 23:16 | Tyler Coffey → Elijah Christophersen | 1a22095731b8020e | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22095731b8020e/ | 44a42f968597a6d9bbe058c0d720ea6b69ab4a33e272a4b25f1d064c5a772936 | Bespoke_Website_Round_2_Edits.pdf |
+| 10 | 2026-11-28 01:51 | Tyler Coffey → Elijah Christophersen | 1a221234f2b8c74d | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a221234f2b8c74d/ | 2bff18627e4125dabb5e926c3af8901296427c67c6863b1f30de36b626511ab5 | Bespoke_Deck_Feature_Photos_for_Elijah.zip, Screenshot_2026-11-28_012746.png, Screenshot_2026-11-28_012910.png |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -108,3 +109,19 @@ Tyler reviewed round 2 of the Bespoke Contracting site and says it is much impro
 
 **Not on file:** Specific contents of Bespoke_Website_Round_2_Edits.pdf (dropdown choices, privacy page notes, photo/wording changes) could not be extracted
 <!-- mailroom:msg=1a22095731b8020e;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22095731b8020e/;sha256=44a42f968597a6d9bbe058c0d720ea6b69ab4a33e272a4b25f1d064c5a772936;conf=0.98;model=claude-sonnet-5;run=20261128T053026Z-e472f2 -->
+
+## 2026-11-28 01:51 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-11-28T07:51:01.000Z -->
+Tyler sent a zip of deck add-on photos (built-in bench, under-deck patio, drink rails, decking patterns/borders) plus two screenshots to go with his earlier edits PDF. He wants non-Bespoke stock photos (the bench and under-deck patio images, from Pexels) labeled "Design example." He flags the three-story staircase gallery as needing a stronger lead image: one uncropped, full-height photo showing scale, plus additional shots of the bottom entrance, upper deck, and a straight-down view, and asks whether thumbnails can be made clickable to open full-size photos. He also mentions a staircase 3D model view he will send separately and plans to photograph his newly finished porch on 2026-11-29, sending lattice skirting close-ups, porch photos, and a Google review. Attachments were not extracted so specific photo content is not on file.
+
+> I'm planning to photograph the porch I just finished tomorrow, and I'll send a close-up of the lattice skirting along with the finished porch photos and the homeowner's Google review.
+> I'll send one view to pair with the finished photos.
+> For those and any other photos that aren't Bespoke projects, I'd like to use the label "Design example."
+
+**Action items**
+- Label stock/non-Bespoke photos as "Design example" (owner eli; no due date)
+- Rework staircase gallery with full-height lead photo, more angles (owner eli; no due date)
+- Make gallery thumbnails clickable to open full-size photos (owner eli; no due date)
+
+**Not on file:** Contents of Bespoke_Deck_Feature_Photos_for_Elijah.zip (not extracted); Contents of Screenshot_2026-11-28_012746.png (not extracted); Contents of Screenshot_2026-11-28_012910.png (not extracted)
+<!-- mailroom:msg=1a221234f2b8c74d;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a221234f2b8c74d/;sha256=2bff18627e4125dabb5e926c3af8901296427c67c6863b1f30de36b626511ab5;conf=0.97;model=claude-sonnet-5;run=20261128T080012Z-ff84a1 -->
