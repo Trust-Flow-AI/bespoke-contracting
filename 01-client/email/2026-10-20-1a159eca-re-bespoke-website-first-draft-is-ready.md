@@ -15,6 +15,7 @@
 | 10 | 2026-11-28 01:51 | Tyler Coffey → Elijah Christophersen | 1a221234f2b8c74d | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a221234f2b8c74d/ | 2bff18627e4125dabb5e926c3af8901296427c67c6863b1f30de36b626511ab5 | Bespoke_Deck_Feature_Photos_for_Elijah.zip, Screenshot_2026-11-28_012746.png, Screenshot_2026-11-28_012910.png |
 | 11 | 2026-11-28 13:48 | Tyler Coffey → Elijah Christophersen | 1a223b3f502ca7a5 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223b3f502ca7a5/ | c94d1069d70d5df59868bc02edf1df7d987c16c5c6d027b57c774e9c5c849afa | Bespoke_New_Front_Porch_Photos_and_Review_6_.zip |
 | 12 | 2026-11-28 15:07 | Tyler Coffey → Elijah Christophersen | 1a223fc2b99df917 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223fc2b99df917/ | aaae79af621e0f7ecd72bbd5a49ed81b08fb1ac5e42487dddce19c8b96274939 | Bespoke_Midtown_Staircase_Four_Views_6_.zip |
+| 13 | 2026-11-30 10:47 | David springer → Tyler Coffey | 1a22d5af10011e21 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22d5af10011e21/ | e2e81bde24459e6ca998ec83b65c0e0ff60e325c268bc89406e5cb30716399d1 | — |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -160,3 +161,18 @@ Tyler sent a fourth and final (for this round) email with a ZIP (Bespoke_Midtown
 
 **Not on file:** Specific photo contents of Bespoke_Midtown_Staircase_Four_Views_6_.zip (not extracted); Exact revised copy/placement notes inside the ZIP; 1 item(s) failed verification and were removed
 <!-- mailroom:msg=1a223fc2b99df917;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223fc2b99df917/;sha256=aaae79af621e0f7ecd72bbd5a49ed81b08fb1ac5e42487dddce19c8b96274939;conf=0.98;model=claude-sonnet-5;run=20261128T213017Z-663326 -->
+
+## 2026-11-30 10:47 CT · David springer
+<!-- mailroom:section sent=2026-11-30T16:47:56.000Z -->
+David (TrustFlow) tells Tyler this is the final free revision round for the Bespoke website. The team will incorporate the Round 2 PDF, deck add-on photos, new front porch photos, and Midtown staircase ZIP into one updated preview by the end of the following week. Click-to-enlarge galleries, the 3D model, and a private scheduling link are excluded from the free build; forms will route requests to Tyler's email instead. After that preview, only actual errors get fixed before launch. At launch the site moves to Tyler's own Webflow account with a 20-minute walkthrough so he can self-edit; further changes after launch would cost $55/hr. We still need Tyler to send the access invites Eli requested on 2026-10-20 (Google Business Profile, Squarespace domain, Analytics, Search Console) before launch.
+
+> We'll work through the Round 2 PDF, the deck add-on photos, the new front porch, and the Midtown staircase ZIP, and send you one updated preview by the end of the week next week.
+> At launch, the site moves into your own Webflow account*, like we planned at the start. You own it, and we'll do a 20-minute walkthrough so you can swap photos, add projects and reviews, and change wo
+> If you've already sent them, let me know and I'll confirm on our end.
+
+**Action items**
+- Confirm Tyler's access invites once sent (owner david; no due date)
+- Send Tyler one consolidated updated preview (owner unassigned; due not on file (sender wrote "by the end of the week next week"))
+
+**Not on file:** Specific contents of the Round 2 PDF edits, deck add-on photo placements, and Midtown staircase ZIP details beyond what was previously summarized
+<!-- mailroom:msg=1a22d5af10011e21;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22d5af10011e21/;sha256=e2e81bde24459e6ca998ec83b65c0e0ff60e325c268bc89406e5cb30716399d1;conf=1.00;model=claude-sonnet-5;run=20261130T170015Z-adff51 -->
