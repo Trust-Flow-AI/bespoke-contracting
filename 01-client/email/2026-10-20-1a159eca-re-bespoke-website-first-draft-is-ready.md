@@ -16,6 +16,7 @@
 | 11 | 2026-11-28 13:48 | Tyler Coffey → Elijah Christophersen | 1a223b3f502ca7a5 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223b3f502ca7a5/ | c94d1069d70d5df59868bc02edf1df7d987c16c5c6d027b57c774e9c5c849afa | Bespoke_New_Front_Porch_Photos_and_Review_6_.zip |
 | 12 | 2026-11-28 15:07 | Tyler Coffey → Elijah Christophersen | 1a223fc2b99df917 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a223fc2b99df917/ | aaae79af621e0f7ecd72bbd5a49ed81b08fb1ac5e42487dddce19c8b96274939 | Bespoke_Midtown_Staircase_Four_Views_6_.zip |
 | 13 | 2026-11-30 10:47 | David springer → Tyler Coffey | 1a22d5af10011e21 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22d5af10011e21/ | e2e81bde24459e6ca998ec83b65c0e0ff60e325c268bc89406e5cb30716399d1 | — |
+| 15 | 2026-11-30 16:32 | Tyler Coffey → David springer | 1a22e96877c87981 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22e96877c87981/ | 3cb1ffb05b69bba8accf88b8471ad9a9cc6aaa3977b448eda0c5c9686bd05070 | — |
 | 14 | 2026-11-30 16:35 | David springer → Tyler Coffey | 1a22e98e33d0b9a6 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22e98e33d0b9a6/ | 7867be2ebbae0bf278cc3026e431cf449a8030812b8d246aa014f1a05f9c6a25 | — |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
@@ -177,6 +178,13 @@ David (TrustFlow) tells Tyler this is the final free revision round for the Besp
 
 **Not on file:** Specific contents of the Round 2 PDF edits, deck add-on photo placements, and Midtown staircase ZIP details beyond what was previously summarized
 <!-- mailroom:msg=1a22d5af10011e21;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22d5af10011e21/;sha256=e2e81bde24459e6ca998ec83b65c0e0ff60e325c268bc89406e5cb30716399d1;conf=1.00;model=claude-sonnet-5;run=20261130T170015Z-adff51 -->
+
+## 2026-11-30 16:32 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-11-30T22:32:13.000Z -->
+Tyler Coffey accepts the final-revision plan for the Bespoke Contracting website and thanks David and Eli for their work. He will revisit Eli's 2026-10-20 email about the requested account access invites (Google Business Profile, Squarespace domain, Analytics, Search Console) and send an update on those. He says he's looking forward to seeing the updated preview next week and getting the site live. No new content edits or files are included in this message.
+
+> I'll go back through Elijah's October 20 email and get you an update on the invites.
+<!-- mailroom:msg=1a22e96877c87981;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22e96877c87981/;sha256=3cb1ffb05b69bba8accf88b8471ad9a9cc6aaa3977b448eda0c5c9686bd05070;conf=0.97;model=claude-sonnet-5;run=20261203T203310Z-9cc1d9 -->
 
 ## 2026-11-30 16:35 CT · David springer
 <!-- mailroom:section sent=2026-11-30T22:35:13.000Z -->
