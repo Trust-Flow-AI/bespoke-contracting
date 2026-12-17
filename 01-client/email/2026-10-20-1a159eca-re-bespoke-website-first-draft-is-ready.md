@@ -19,6 +19,7 @@
 | 15 | 2026-11-30 16:32 | Tyler Coffey → David springer | 1a22e96877c87981 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22e96877c87981/ | 3cb1ffb05b69bba8accf88b8471ad9a9cc6aaa3977b448eda0c5c9686bd05070 | — |
 | 14 | 2026-11-30 16:35 | David springer → Tyler Coffey | 1a22e98e33d0b9a6 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/11/1a22e98e33d0b9a6/ | 7867be2ebbae0bf278cc3026e431cf449a8030812b8d246aa014f1a05f9c6a25 | — |
 | 16 | 2026-12-11 14:48 | Elijah Christophersen → tyler@bespokecontractingllc.com | 1a266ddcbc384688 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/12/1a266ddcbc384688/ | 19aa09a507ba3c5ddc71811e1118988444327ce215e425af072d63365df77d7c | — |
+| 17 | 2026-12-17 11:22 | Tyler Coffey → Elijah Christophersen | 1a28507491d5d468 | tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/12/1a28507491d5d468/ | 242f4050d9f371892c5190493951db98e68a026c7c47b55d8082a853fb4c23d1 | — |
 
 ## 2026-10-20 11:44 CT · Tyler Coffey
 <!-- mailroom:section sent=2026-10-20T16:44:22.000Z -->
@@ -198,3 +199,16 @@ Eli sent Tyler an updated Bespoke Contracting website preview link (bespoke-cont
 
 > We'll hook that up when the site moves to Webflow and run your test there before launch.
 <!-- mailroom:msg=1a266ddcbc384688;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/12/1a266ddcbc384688/;sha256=19aa09a507ba3c5ddc71811e1118988444327ce215e425af072d63365df77d7c;conf=0.98;model=claude-sonnet-5;run=20261211T210025Z-101392 -->
+
+## 2026-12-17 11:22 CT · Tyler Coffey
+<!-- mailroom:section sent=2026-12-17T17:22:28.000Z -->
+Tyler approves the updated Bespoke Contracting website design and says he's ready to launch. He will handle getting Google Business Profile and Search Console access set up himself, and will coordinate the Squarespace domain access with Eli on launch day rather than beforehand. He asks Eli for availability to schedule the handoff and walkthrough. No new content edits or files in this message; it closes out the design-review loop and moves the project toward the launch/handoff phase.
+
+> I'll work on getting the Google Business Profile and Search Console access squared away and coordinate the Squarespace domain access with you on launch day.
+> Let me know what your availability looks like for the handoff and walkthrough so we can get everything scheduled.
+
+**Action items**
+- Share handoff/walkthrough availability with Tyler (owner eli; no due date)
+
+**Not on file:** Specific proposed handoff/walkthrough dates or times
+<!-- mailroom:msg=1a28507491d5d468;thread=1a159ecadaee94d6;raw=tucci-shop-optiplex-7050:/srv/mailroom/raw/2026/12/1a28507491d5d468/;sha256=242f4050d9f371892c5190493951db98e68a026c7c47b55d8082a853fb4c23d1;conf=0.98;model=claude-sonnet-5;run=20261217T173008Z-93de48 -->
