@@ -1,3 +1,5 @@
+> **Superseded 2026-12-23, never sent.** David: Eli already emailed Tyler. Do not send this draft (see the comms log).
+
 Subject: Re: Bespoke website: first draft is ready to look at
 
 Hey Tyler,
